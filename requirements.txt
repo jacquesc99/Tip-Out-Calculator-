@@ -1,6 +1,1 @@
-streamlit
-streamlit>=1.37.0
-openpyxl
-qrcode
-pillow
-ploty
+streamlit==1.37.0
